@@ -2,7 +2,7 @@
 * Skriptrepo mit Begleitdokumentation
  * Überschneidung mit Analyseguide → Tübingen und Rostock
 
-Ideensammlung - Repoinhalte:
+## Ideensammlung - Repoinhalte:
 * Vorarbeiten wie Beispiel-Skripte (aus PEDREF entwickelt) usw. als Links in README des neuen Repos aufführen
 * Beginn mit Code Snippets
 * Anfang mit Datenextraktion direkt aus FHIR-Repositories (FHIR auswerten, Basic Data Discovery)
@@ -12,6 +12,6 @@ Ideensammlung - Repoinhalte:
 * Zusatz: Grundstatistiken als Standard-Output → Plausibilitätsprüfung
 * Machine Learning: Beispiele wie "so führt man Cross-Validation durch" (auf MII-Datenstruktur)
 
-weitere Ausbaustufen
+## weitere Ausbaustufen
 * teilautomatisierte Analysen ("Ich will einfach nur eine Regression rechnen!" Endpunkt + Parameter und geht), gedockertes Deliverable
 * Ausführbarkeit der Umsetzungen in [FLAME](https://docs.privateaim.net/)
