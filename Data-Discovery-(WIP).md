@@ -16,11 +16,14 @@ TODOs:
   * inconsistent units
   * constant columns
   * outliers
+* generische Lösung? Oder Beispielumsetzungen für 2-3 Anwendungsfälle?
+
 
 output:
 * cohort summary table: demographic table (overall + each outcome separately)
 * missingness report: NaNs per feature
 * time coverage: how much data exists over time (row counts, unique patients/encounters, missingness/feature availability, ggf. outcome/target variable) 
+* data quality report: impossible values, inconsistent units, outliers, invalid dates
 * for predictions (ML/stat. analysis): target prevalence overall + by certain groups (depending on research question)
 * 
 
