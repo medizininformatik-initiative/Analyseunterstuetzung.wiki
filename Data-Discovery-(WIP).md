@@ -1,6 +1,8 @@
 Annahme: data discovery auf flattened Ressourcen von aether Pipeline
 
-Beispiel für DUP-Pipeline-Output: https://github.com/juliangruendner/dup-pipeline-example-analysis
+Beispiel für DUP-Pipeline: https://github.com/juliangruendner/dup-pipeline-example-analysis
+
+Beispiel-csv-Dateien: https://github.com/medizininformatik-initiative/fdpg-analysis-kit/tree/main/test-data 
 
 TODOs:
 * flattened Output verstehen:
