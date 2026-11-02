@@ -2,5 +2,6 @@
 
 * Unterschiedliche Fallebenen werden referenziert (z.B. MedikationAdm, MedikationStatement) -> siehe DUP Curate, InterPolar
 * Encounter Timestamps Aufnahme/Entlass vorhanden, aber Status 'in progress'
+* Encounter haben nur start, kein end, sind aber trotzdem finished
 * Consentfilter Thematik -> Skript in Code Repo FDPG (verteilt & zentral)
 * 
