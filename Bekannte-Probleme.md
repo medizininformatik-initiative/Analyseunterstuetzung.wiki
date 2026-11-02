@@ -1,3 +1,5 @@
+Zum Aufbau von realistischen Testdaten & Priorisieren von Skripten, sammeln wir typische Probleme bei der Durchführung der Analysen.
+
 # Sammlung von Heterogintäten und Problemen
 
 * Unterschiedliche Fallebenen werden referenziert (z.B. MedikationAdm, MedikationStatement) -> siehe DUP Curate, InterPolar
