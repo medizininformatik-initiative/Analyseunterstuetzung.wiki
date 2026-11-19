@@ -1,0 +1,10 @@
+detailliertes Issue: https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3
+
+
+Entscheidungen:
+* Use Case: **einfachen Standardfall** abbilden: simple Tabelle mit Infos, die die meisten Analysen wollen
+* nur die Infos aus `MedicationAdministration.dosage.dose` werden berücksichtigt
+  * `MedicationAdministration.dosage.route` wird erstmal ignoriert 
+  * `MedicationAdministration.dosage.rate[x]` wird erstmal ignoriert
+* Zielformat: siehe https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3, Goal
+  * Spalte `Dosierung (Strukturiert) (nicht Pflicht)`: Aufteilung in `value`, `unit` und `code` (ggf. auch `system`)
