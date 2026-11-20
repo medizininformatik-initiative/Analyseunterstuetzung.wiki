@@ -18,8 +18,8 @@ Zieltabelle:
 | `patient_id` | Id des zugehörigen Patienten |
 | `encounter_id` | Id des zugeordneten Encounters|
 | `medication_code` | Medicationcode, ATC(DE) > ATC(EN) > PZN, wenn in der Quellressource nicht vorhanden dann in verlinkter Medication nachschauen |
-| `medication_code_source` | Spaltenname der csv, aus der `medication_code` entnommen wurde, entweder aus der Tabelle der Quellressource oder aus der verlinkten Medication-Ressource|
 | `medication_code_system_version` | system-url und version zu `medication_code`, mit `\|` getrennt, z.B. `http://fhir.de/CodeSystem/ifa/pzn\|2020`|
+| `medication_code_source` | Spaltenname der csv, aus der `medication_code` entnommen wurde, entweder aus der Tabelle der Quellressource oder aus der verlinkten Medication-Ressource|
 | `dosage_value` | Wert aus `MedicationAdministration_dosage_dose_value` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_value`|
 | `dosage_code` | Wert aus `MedicationAdministration_dosage_dose_code` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_code`|
 | `dosage_system` | Wert aus `MedicationAdministration_dosage_dose_system` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_system`|
