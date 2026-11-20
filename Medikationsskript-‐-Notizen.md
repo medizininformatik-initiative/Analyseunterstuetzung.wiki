@@ -25,7 +25,8 @@ Zieltabelle:
 | dosierung_system | Wert aus `MedicationAdministration_dosage_dose_system` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_system`|
 | dosierung_freitext | Wert aus `MedicationAdministration_dosage_text` bzw. `MedicationStatement_dosage_text`|
 | wirkstoff | ASK codes aus einer verlinkten Medication|
-| Zeitstempel | `MedicationAdministration_effective_X_Effectivedatetime` bzw. `MedicationStatement_effective_X_Effectivedatetime`|
+| zeitstempel_start | Das jeweilige `effective_X_Effectivedatetime` bzw. `effective_X_Effectiveperiod_start`|
+| zeitstempel_end | Das jeweilige `effective_X_Effectiveperiod_end`|
 | quelle_medication_code | Spaltenname der csv, aus der `medication_code` entnommen wurde, entweder aus der Tabelle der Quellressource oder aus der verlinkten Medication-Ressource|
 
 Überlegungen:
