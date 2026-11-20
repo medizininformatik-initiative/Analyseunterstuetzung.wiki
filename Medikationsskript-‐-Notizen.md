@@ -31,3 +31,4 @@ Zieltabelle:
 Überlegungen:
 * Config:
   * Parameter: welche Profile MedicationAdministration, MedicationStatement oder MedicationRequest relevant; Rest wird ignoriert
+  * man könnte auch die Aufschlüsselung der Wirkstoffe optional in der config machen; dann würde man am Ende des Skripts einfach alle mehrfachen Einträge droppen oder gar nicht erst in die Wirkstoff-Logik abspringen.
