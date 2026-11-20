@@ -19,7 +19,7 @@ Zieltabelle:
 | fall_id | Id des zugeordneten Einreichtungskontakt-Encounters|
 | patient_id | Id des zugehörigen Patienten |
 | medication_code | Medicationcode, ATC(DE) > ATC(EN) > PZN, wenn in der Quellressource nicht vorhanden dann in verlinkter Medication nachschauen |
-| system_version | system-url und version zu `medication_code`, mit `|` getrennt, z.B. `http://fhir.de/CodeSystem/ifa/pzn|2020`|
+| system_version | system-url und version zu `medication_code`, mit `\|` getrennt, z.B. `http://fhir.de/CodeSystem/ifa/pzn|2020`|
 | dosierung_wert | Wert aus `MedicationAdministration_dosage_dose_value` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_value`|
 | dosierung_code | Wert aus `MedicationAdministration_dosage_dose_code` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_code`|
 | dosierung_system | Wert aus `MedicationAdministration_dosage_dose_system` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_system`|
