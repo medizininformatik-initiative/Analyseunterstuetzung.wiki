@@ -6,11 +6,10 @@ Entscheidungen:
 * nur die Infos aus `MedicationAdministration.dosage.dose` werden berücksichtigt
   * `MedicationAdministration.dosage.route` wird erstmal ignoriert 
   * `MedicationAdministration.dosage.rate[x]` wird erstmal ignoriert
-  * `Quell-Element (Code)` wird mit dem Spaltennamen aus der Ursprungs-csv befüllt, aus dem der Code für Spalte `Medikationscode` genommen wurde 
-* Zielformat: siehe https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3, Goal
-  * Spalte `Dosierung (Strukturiert) (nicht Pflicht)`: Aufteilung in `value`, `unit` und `code` (ggf. auch `system`)
-  * Spalte zur Unterscheidung: Medikationsgabe (MedicationAdministration), Medikationsplan (MedicationStatement) 
   * MedicationRequest wird erstmal nicht verwendet
+  * Mehrere Codes aus der gleichen Ressource (z.B ATC medication Codes oder ASK ingredient codes) werden in mehrere Zeilen geschrieben, nicht in die gleiche 
+* Zielformat: siehe https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3, Goal
+
 
 Zieltabelle:
 
