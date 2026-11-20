@@ -9,7 +9,8 @@ Entscheidungen:
   * `Quell-Element (Code)` wird mit dem Spaltennamen aus der Ursprungs-csv befüllt, aus dem der Code für Spalte `Medikationscode` genommen wurde 
 * Zielformat: siehe https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3, Goal
   * Spalte `Dosierung (Strukturiert) (nicht Pflicht)`: Aufteilung in `value`, `unit` und `code` (ggf. auch `system`)
-  * Spalte zur Unterscheidung: Medikationsgabe (MedicationAdministration), Medikationsplan (MedicationStatement) oder Medikationsanforderung (MedicationRequest)
+  * Spalte zur Unterscheidung: Medikationsgabe (MedicationAdministration), Medikationsplan (MedicationStatement) 
+  * MedicationRequest wird erstmal nicht verwendet
 
 Zieltabelle:
 
