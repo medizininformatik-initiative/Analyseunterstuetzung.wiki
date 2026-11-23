@@ -27,7 +27,8 @@ Zieltabelle:
 | `dosage_code` | Wert aus `MedicationAdministration_dosage_dose_code` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_code`|
 | `dosage_system` | Wert aus `MedicationAdministration_dosage_dose_system` bzw. `MedicationStatement_dosage_doseAndRate_dose_X_Dosequantity_system`|
 | `dosage_text` | Wert aus `MedicationAdministration_dosage_text` bzw. `MedicationStatement_dosage_text`|
-| `ingredient` | ASK codes aus einer verlinkten Medication|
+| `ingredient_code` | ASK > SNOMED > CAS > UNII Code aus dem ingredient.item einer verlinkten Medication wenn hier eine Medication referenziert ist, dann dort nachschauen|
+| `ingredient_code_system_version` | system-url und version zu `ingredient_code`, mit `\|` getrennt|
 | `start_date` | Das jeweilige `effective_X_Effectivedatetime` bzw. `effective_X_Effectiveperiod_start`|
 | `end_date` | Das jeweilige `effective_X_Effectiveperiod_end`|
 
