@@ -8,6 +8,7 @@ Entscheidungen:
   * `MedicationAdministration.dosage.rate[x]` wird erstmal ignoriert
 * MedicationRequest wird erstmal nicht verwendet
 * Mehrere Codes aus der gleichen Ressource (z.B ATC medication Codes oder ASK ingredient codes) werden in mehrere Zeilen geschrieben, nicht in die gleiche 
+* Wir filtern auf Ressourcen mit status `actice` oder `completed`
 
 
 Zieltabelle:
