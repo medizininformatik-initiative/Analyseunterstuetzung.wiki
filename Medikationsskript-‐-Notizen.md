@@ -1,4 +1,5 @@
-detailliertes Issue: https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3
+Detailliertes Issue: https://github.com/medizininformatik-initiative/Skriptlibrary-FDPG/issues/3
+Profile: https://www.medizininformatik-initiative.de/Kerndatensatz/KDS_Medikation_2026/MIIIGModulMedikation-TechnischeImplementierung-FHIR-Profile.html
 
 
 Entscheidungen:
