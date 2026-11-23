@@ -11,7 +11,7 @@ Entscheidungen:
 * MedicationRequest wird erstmal nicht verwendet
 * Mehrere Codes aus der gleichen Ressource (z.B ATC medication Codes oder ASK ingredient codes) werden in mehrere Zeilen geschrieben, nicht in die gleiche 
 * Wir filtern auf MedicationAdministration/Statement Ressourcen mit status `active` oder `completed`
-* Bei Medication werfen wir ingredients weg, die `Medication_ingredient_isActive` auf `false` haben, aber bei fehlendem Wert lassen wir sie drin
+* Bei Medication werfen wir ingredients weg, die `Medication_ingredient_isActive` auf `false` haben, missing und `true` lassen wir drin
 
 
 Zieltabelle:
