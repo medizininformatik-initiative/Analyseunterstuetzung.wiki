@@ -9,7 +9,7 @@ Entscheidungen:
   * `MedicationAdministration.dosage.route` wird erstmal ignoriert 
   * `MedicationAdministration.dosage.rate[x]` wird erstmal ignoriert
 * MedicationRequest wird erstmal nicht verwendet
-* Mehrere Codes aus der gleichen Ressource (z.B ATC medication Codes oder ASK ingredient codes) werden in mehrere Zeilen geschrieben, nicht in die gleiche 
+* Mehrere Codes des gleichen Codesystems aus der gleichen Ressource (z.B ATC medication Codes oder ASK ingredient codes) werden in mehrere Zeilen geschrieben, nicht in die gleiche 
 * Wir filtern auf MedicationAdministration/Statement Ressourcen mit status `active` oder `completed`
 * Bei Medication werfen wir ingredients weg, die `Medication_ingredient_isActive` auf `false` haben, missing und `true` lassen wir drin
 * Auswahl der Codesysteme für medication.code und ingredient.code: Es wird jeweils nur ein festes Codesystem verwendet. Welches Codesystem verwendet wird ist konfigurierbar, ATC-DE als default für medication.code, ASK als default für ingredient.code. 
