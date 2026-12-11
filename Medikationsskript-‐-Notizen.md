@@ -13,6 +13,7 @@ Entscheidungen:
 * Wir filtern auf MedicationAdministration/Statement Ressourcen mit status `active` oder `completed`
 * Bei Medication werfen wir ingredients weg, die `Medication_ingredient_isActive` auf `false` haben, missing und `true` lassen wir drin
 * Auswahl der Codesysteme für medication.code und ingredient.code: Es wird jeweils nur ein festes Codesystem verwendet. Welches Codesystem verwendet wird ist konfigurierbar, ATC-DE als default für medication.code, ASK als default für ingredient.code. 
+* Wenn kein Encounter verlinkt ist, matchen wir über Zeitpunkt und Pat ID und wenn ein Encounter verlinkt ist, der kein Einrichtungskontakt ist, suchen wir den passenden Einrichtungskontakt raus.
 
 
 Zieltabelle:
